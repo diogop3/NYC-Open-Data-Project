@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>NYC Pool Inspections</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <script src="script.js"></script>
+   </head>
+
+  <body onload="init()">
+    <div id="banner" class="container center">
+      <div style="text-align:center">
+          <h1>NYC Pool Inspections</h1>
+          <h2>Analysis Page</h2>
+      </div>
+    </div>
+
+    <div class="container subbanner">
+      <div>
+        <a class="button" href="index.html">Home Page</a> 
+        <a class="button" href="info.html"> Information Page</a>
+        <a class="button" href="analysis.html"> Analysis Page</a>
+       </div>
+    </div>
+    <div >
+      <input type="text" id="borough" placeholder="Enter borough" > &nbsp; <a class="button" onclick="filterByborough()"> Search by Borough </a>
+    </div>
+
+    <div id="output" class="container">
+      <div id="leftPanel2" class="container"></div>
+      <div id="map"></div>
+    </div>
+
+    <div id="footer" class="container center">
+      <h3>NYC Pool Inspections</h3>
+    </div>  
+  </body>
+</html>

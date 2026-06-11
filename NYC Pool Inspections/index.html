@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8"> 
+    <meta name="viewport" content="width=device-width"> 
+    <title>NYC Pool Inspections</title> 
+    <link href="style.css" rel="stylesheet" type="text/css" /> 
+    <script src="script.js"></script>
+  </head>
+
+<body onload="init()">
+
+  <!-- Banner -->
+  <div id="banner" class="container center">
+    <div style="text-align:center">
+      <h1>NYC Pool Inspections</h1>
+      <h2>Open Data Dashboard</h2>
+      <p>Exploring public swimming pool inspections across New York City</p>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <div class="container subbanner">
+    <div>
+      <a class="button" href="index.html">Home Page</a>
+      <a class="button" href="info.html">Information Page</a>
+      <a class="button" href="analysis.html">Analysis Page</a>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="container">
+
+    <!-- Left Panel -->
+    <div id="leftPanel">
+
+      <div class="card">
+        <h3>Dataset Facts</h3>
+        <ul>
+          <li>Public NYC Open Data Dataset</li>
+          <li>Contains pool inspection records</li>
+          <li>Includes inspection dates</li>
+          <li>Tracks violations and compliance</li>
+          <li>Supports public health transparency</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Key Questions</h3>
+        <ul>
+          <li>Which pools have the most inspections?</li>
+          <li>What violations occur most often?</li>
+          <li>How do boroughs compare?</li>
+          <li>Are compliance rates improving?</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Right Panel -->
+    <div class="card" id="rightPanel">
+
+      <h1>Welcome to NYC Pool Inspections</h1>
+
+      <p>
+        This website explores the NYC Pool Inspections dataset from NYC Open Data.
+        The dataset contains inspection information for public swimming pools
+        throughout New York City. These inspections help ensure that facilities
+        meet health and safety standards for residents and visitors.
+      </p>
+
+      <br>
+
+      <h2>What Information Does the Dataset Include?</h2>
+
+      <ul>
+        <li>Pool names and locations</li>
+        <li>Inspection dates</li>
+        <li>Inspection outcomes</li>
+        <li>Violation descriptions</li>
+        <li>Health and safety observations</li>
+        <li>Regulatory compliance information</li>
+      </ul>
+
+      <br>
+
+      <h2>Why Is This Important?</h2>
+
+      <p>
+        Swimming pool inspections help protect public health by ensuring
+        proper sanitation, water quality, and facility maintenance.
+        By analyzing inspection data, we can identify trends,
+        understand common violations, and evaluate overall compliance
+        across New York City.
+      </p>
+
+      <br>
+
+      <h2>Website Sections</h2>
+
+      <div class="container">
+
+        <div class="card">
+          <h3>Information Page</h3>
+          <p>
+            Learn about the dataset, its variables,
+            and where the data comes from.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Analysis Page</h3>
+          <p>
+            View charts, graphs, and insights
+            generated from the inspection records.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <div id="footer" class="container center">
+    <h3>NYC Pool Inspections</h3>
+    <p>Using Open Data to Promote Public Health and Transparency</p>
+  </div>
+
+</body>

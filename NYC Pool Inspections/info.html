@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>NYC Pool Inspections</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <script src="script.js"></script>
+   </head>
+
+  <body onload="init()">
+    <div id="banner" class="container center">
+      <div style="text-align:center">
+          <h1>NYC Pool Inspections</h1>
+          <h2>Info Page</h2>
+      </div>
+    </div>
+
+    <div class="container subbanner">
+      <div>
+        <a class="button" href="index.html">Home Page</a> 
+        <a class="button" href="info.html"> Information Page</a>
+        <a class="button" href="analysis.html"> Analysis Page</a>
+       </div>
+    </div>
+
+    <div class="container">
+      <div id="leftPanel">
+        <div class="card">
+          <h3>SEARCH By Zip Code</h3>
+          <input type="text" id="zipcode" placeholder="Enter Zip Code">
+          <hr></hr>
+          <input type="button" value="Search" onclick="filterByZipCode()">
+        </div>
+        <div class="card">
+          <h3>SEARCH By Inspection Type Type</h3>
+          <input type="text" id="inspectionType" placeholder="Enter Inspection Type">
+          <hr></hr>
+          <input type="button" value="Search" onclick="filterbyInspectionType()">
+        </div>
+
+        <div class="card">
+          <h3>SEARCH By Borough</h3>
+          <input type="text" id="borough" placeholder="Enter Borough">
+          <hr></hr>
+          <input type="button" value="Search" onclick="filterByborough()">
+        </div
+      </div>
+      </div>
+
+      <div class="card" id="rightPanel1">
+        <h1>Pool Inspections</h1>
+        <div id="result" class="container"></div>
+        <div id="output" class="container"></div>
+      </div>
+      
+    </div>
+
+    <div id="footer" class="container center">
+      <h3>NYC Pool Inspections</h3>
+    </div>  
+  </body>
+</html>
