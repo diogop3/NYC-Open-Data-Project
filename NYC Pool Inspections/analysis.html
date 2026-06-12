@@ -1,39 +1,112 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width">
-    <title>NYC Pool Inspections</title>
-    <link href="style.css" rel="stylesheet" type="text/css" />
-    <script src="script.js"></script>
-   </head>
 
-  <body onload="init()">
-    <div id="banner" class="container center">
-      <div style="text-align:center">
-          <h1>NYC Pool Inspections</h1>
-          <h2>Analysis Page</h2>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>NYC Pool Inspections - Analysis Page</title>
+
+  <link href="style.css" rel="stylesheet" type="text/css">
+  <link href="c3.css" rel="stylesheet" type="text/css">
+
+  <script src="d3.js"></script>
+  <script src="c3.js"></script>
+  <script src="script.js"></script>
+</head>
+
+<body onload="init()">
+
+  <!-- Banner -->
+  <div id="banner" class="container center">
+    <div style="text-align:center">
+      <h1>🏊 NYC Pool Inspections</h1>
+      <h2>Analysis Page</h2>
+      <p>Visualizing inspection trends across New York City boroughs.</p>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <div class="container subbanner center">
+    <a class="button" href="index.html">Home Page</a>
+    <a class="button" href="info.html">Information Page</a>
+    <a class="button" href="analysis.html">Analysis Page</a>
+  </div>
+
+  <!-- Main Content -->
+  <div class="container">
+
+    <!-- Left Panel -->
+    <div id="leftPanel1">
+
+      <div class="card">
+        <h2>📊 Borough Analysis</h2>
+
+        <p>
+          Generate a chart showing the number of pool inspections
+          recorded in each NYC borough.
+        </p>
+
+        <label class="heading">
+          Select Chart Type:
+        </label>
+
+        <br><br>
+
+        <select id="chartType">
+          <option value="bar">Bar Chart</option>
+          <option value="pie">Pie Chart</option>
+          <option value="donut">Donut Chart</option>
+        </select>
+
+        <br><br>
+
+        <input
+          type="button"
+          class="button"
+          value="Generate Chart"
+          onclick="inspectionsByBorough()">
       </div>
+
+      <br>
+
+      <div class="card">
+        <h3>Analysis Goal</h3>
+
+        <p>
+          This visualization compares inspection activity
+          across Queens, Manhattan, Brooklyn, the Bronx,
+          and Staten Island.
+        </p>
+      </div>
+
     </div>
 
-    <div class="container subbanner">
-      <div>
-        <a class="button" href="index.html">Home Page</a> 
-        <a class="button" href="info.html"> Information Page</a>
-        <a class="button" href="analysis.html"> Analysis Page</a>
-       </div>
-    </div>
-    <div >
-      <input type="text" id="borough" placeholder="Enter borough" > &nbsp; <a class="button" onclick="filterByborough()"> Search by Borough </a>
+    <!-- Right Panel -->
+    <div class="card" id="rightPanel">
+
+      <h1>Inspection Analysis</h1>
+
+      <p>
+        Use the controls on the left to create a visualization
+        of pool inspection records by borough.
+      </p>
+
+      <hr>
+
+      <div id="output"></div>
+
     </div>
 
-    <div id="output" class="container">
-      <div id="leftPanel2" class="container"></div>
-      <div id="map"></div>
-    </div>
+  </div>
 
-    <div id="footer" class="container center">
-      <h3>NYC Pool Inspections</h3>
-    </div>  
-  </body>
+  <!-- Footer -->
+  <div id="footer" class="container center">
+    <div style="text-align:center">
+      <h3>NYC Pool Inspections Dashboard</h3>
+    </div>
+  </div>
+
+</body>
+
 </html>
+```

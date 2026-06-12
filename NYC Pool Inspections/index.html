@@ -1,118 +1,124 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <meta charset="utf-8"> 
-    <meta name="viewport" content="width=device-width"> 
-    <title>NYC Pool Inspections</title> 
-    <link href="style.css" rel="stylesheet" type="text/css" /> 
-    <script src="script.js"></script>
-  </head>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>NYC Pool Inspections Dashboard</title>
 
-<body onload="init()">
+  <link href="style.css" rel="stylesheet" type="text/css">
+</head>
 
-  <!-- Banner -->
+<body>
+
   <div id="banner" class="container center">
     <div style="text-align:center">
-      <h1>NYC Pool Inspections</h1>
-      <h2>Open Data Dashboard</h2>
-      <p>Exploring public swimming pool inspections across New York City</p>
+      <h1>🏊 NYC Pool Inspections Dashboard</h1>
+      <h2>Exploring Public Pool Safety in New York City</h2>
     </div>
   </div>
 
-  <!-- Navigation -->
-  <div class="container subbanner">
-    <div>
-      <a class="button" href="index.html">Home Page</a>
-      <a class="button" href="info.html">Information Page</a>
-      <a class="button" href="analysis.html">Analysis Page</a>
-    </div>
+  <div class="container subbanner center">
+    <a class="button" href="index.html">Home</a>
+    <a class="button" href="info.html">Dataset Information</a>
+    <a class="button" href="analysis.html">Data Analysis</a>
   </div>
 
-  <!-- Main Content -->
   <div class="container">
 
-    <!-- Left Panel -->
-    <div id="leftPanel">
+    <div id="leftPanel1">
 
       <div class="card">
-        <h3>Dataset Facts</h3>
-        <ul>
-          <li>Public NYC Open Data Dataset</li>
-          <li>Contains pool inspection records</li>
-          <li>Includes inspection dates</li>
-          <li>Tracks violations and compliance</li>
-          <li>Supports public health transparency</li>
+        <h3>📊 Quick Facts</h3>
+
+        <ul style="text-align:left;">
+          <li>Publicly available NYC Open Data dataset</li>
+          <li>Contains inspection records for public pools</li>
+          <li>Tracks health and safety violations</li>
         </ul>
       </div>
 
+      <br>
+
       <div class="card">
-        <h3>Key Questions</h3>
-        <ul>
-          <li>Which pools have the most inspections?</li>
-          <li>What violations occur most often?</li>
-          <li>How do boroughs compare?</li>
-          <li>Are compliance rates improving?</li>
+        <h3>❓ Research Questions</h3>
+
+        <ul style="text-align:left;">
+          <li>Which borough has the most inspections?</li>
+          <li>What violations occur most frequently?</li>
+          <li>How many pools pass inspections?</li>
+          <li>Are safety standards improving over time?</li>
         </ul>
       </div>
 
     </div>
 
-    <!-- Right Panel -->
-    <div class="card" id="rightPanel">
+    <div id="rightPanel">
 
-      <h1>Welcome to NYC Pool Inspections</h1>
+      <div class="card">
 
-      <p>
-        This website explores the NYC Pool Inspections dataset from NYC Open Data.
-        The dataset contains inspection information for public swimming pools
-        throughout New York City. These inspections help ensure that facilities
-        meet health and safety standards for residents and visitors.
-      </p>
+        <h1>Welcome to my NYC Pool Inspections Project</h1>
+
+        <p>
+          The <span class="highlight">NYC Pool Inspections Dataset</span>
+          contains records of inspections conducted at public swimming
+          pools throughout New York City. These inspections help ensure
+          that facilities maintain safe water quality, proper sanitation,
+          and compliance with public health regulations.
+        </p>
+
+        <br>
+
+        <h2>🏖 Why Pool Inspections Matter</h2>
+
+        <p>
+          Public pools are important recreational spaces for thousands of
+          New Yorkers each year. Regular inspections help identify potential
+          health risks, prevent unsafe conditions, and ensure that pools
+          meet required standards before welcoming visitors.
+        </p>
+
+        <br>
+
+        <h2>📋 Information Included in the Dataset</h2>
+
+        <ul style="text-align:left;">
+          <li>Pool Inspection Type</li>
+          <li>PHH ViolationsCritical</li>
+          <li>Critical Violations</li>
+          <li>General Violations</li>
+          <li>Zip Code</li>
+          <li>Borough</li>
+        </ul>
+
+        <br>
+
+        <h2>🎯 Project Goals</h2>
+
+        <p>
+          This dashboard helps users explore inspection trends,
+          compare results across boroughs, and better understand
+          how public health agencies monitor swimming pool safety.
+        </p>
+
+      </div>
 
       <br>
-
-      <h2>What Information Does the Dataset Include?</h2>
-
-      <ul>
-        <li>Pool names and locations</li>
-        <li>Inspection dates</li>
-        <li>Inspection outcomes</li>
-        <li>Violation descriptions</li>
-        <li>Health and safety observations</li>
-        <li>Regulatory compliance information</li>
-      </ul>
-
-      <br>
-
-      <h2>Why Is This Important?</h2>
-
-      <p>
-        Swimming pool inspections help protect public health by ensuring
-        proper sanitation, water quality, and facility maintenance.
-        By analyzing inspection data, we can identify trends,
-        understand common violations, and evaluate overall compliance
-        across New York City.
-      </p>
-
-      <br>
-
-      <h2>Website Sections</h2>
 
       <div class="container">
 
-        <div class="card">
-          <h3>Information Page</h3>
+        <div class="card" style="flex:1; margin:10px;">
+          <h3>📖 Information Page</h3>
           <p>
-            Learn about the dataset, its variables,
-            and where the data comes from.
+            Learn about the dataset, variables,
+            and the source of the information.
           </p>
         </div>
 
-        <div class="card">
-          <h3>Analysis Page</h3>
+        <div class="card" style="flex:1; margin:10px;">
+          <h3>📈 Analysis Page</h3>
           <p>
-            View charts, graphs, and insights
-            generated from the inspection records.
+            Explore charts of inspection
+            trends across New York City.
           </p>
         </div>
 
@@ -122,10 +128,11 @@
 
   </div>
 
-  <!-- Footer -->
   <div id="footer" class="container center">
-    <h3>NYC Pool Inspections</h3>
-    <p>Using Open Data to Promote Public Health and Transparency</p>
+    <div style="text-align:center">
+      <h3>NYC Pool Inspections Dashboard</h3>
+    </div>
   </div>
 
 </body>
+</html>

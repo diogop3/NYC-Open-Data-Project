@@ -83,7 +83,8 @@ nav a:hover{
   border: 1px solid #777;
 }
 #output{
-  flex-wrap:wrap;
+  flex-wrap:wrap;  
+  background-color: beige;
 }
 .fit{
   width:150px;
@@ -101,7 +102,7 @@ nav a:hover{
   overflow-y: scroll;
 }
 
-#rightPanel1{
+#rightPanel{
   flex:2;
   
 }
@@ -116,13 +117,4 @@ nav a:hover{
   color:red;
   max-width: 200px;
   font-size: 20px;
-}
-#map{
-  flex:1;
-  width:90%;
-  margin-top:50px;
-  height:400px;  /* Required for Leaflet map */  
-  border-radius:10px;
-  box-shadow:2px 2px 2px black;
-  background-color:silver;
 }
